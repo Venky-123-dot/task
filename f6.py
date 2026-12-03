@@ -1,0 +1,1 @@
+print("i am in f6 .py")
